@@ -2,15 +2,17 @@
 
 > **Unofficial, noncommercial community asset repository.** Original PS1 game data is never included—contributors supply their own retail game media locally.
 
+Pair these archives with **[HD Pose Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.1-beta)** (authoring & custom Dart import) and **[LOD HD Player v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)** (playing the HD remaster).
+
 ## Which Asset Archive Do I Need?
 
-Download from **[Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases)**:
+Download from **[LOD-HD-Assets v0.1.0-beta](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/tag/v0.1.0-beta)** *(this is the current Assets release—distinct from the superseded `LOD HD Player v0.1.0-beta`)*:
 
 | Archive | Size | Who needs it |
 | --- | ---: | --- |
-| **Kongol Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) | 44 MB | **Everyone starting HD Pose Studio** — extract into the `HD Pose Studio.exe` folder for your first field & battle exercises. |
-| **Authoring Assets Part 1 & 2** (`M3-4B1_AUTHORING_ASSETS_01.zip`, `M3-4B1_AUTHORING_ASSETS_02.zip`) | 1.64 GB + 288 MB | **9-character animators & artists** — extract into the same Studio root (their `library/` folders merge). Keep your edits under `state/`. |
-| **Player Payloads & Packaging Inputs** (`M3-4B1_PLAYER_PAYLOADS.zip`, `M3-4B1_PLAYER_PACKAGING_INPUTS.zip`) | 1.58 GB + 1.5 MB | **Engine maintainers & release builders** — content-addressed inputs for [building Player media](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/blob/main/BUILD_AND_PACKAGE.md). |
+| **Studio Starter Assets** ([`M3-4B1_STUDIO_STARTER_ASSETS.zip`](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip)) | 43.7 MiB | **Everyone starting HD Pose Studio** — extract into the `HD Pose Studio.exe` folder for your first field & battle exercises. |
+| **Authoring Assets Part 1 & 2** ([`M3-4B1_AUTHORING_ASSETS_01.zip`](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_AUTHORING_ASSETS_01.zip), [`M3-4B1_AUTHORING_ASSETS_02.zip`](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_AUTHORING_ASSETS_02.zip)) | 1.64 GiB + 288 MiB | **9-character animators & artists** — extract into the same Studio root (their `library/` folders merge). Keep your edits under `state/`. |
+| **Player Payloads & Packaging Inputs** (`M3-4B1_PLAYER_PAYLOADS.zip`, `M3-4B1_PLAYER_PACKAGING_INPUTS.zip`) | 1.58 GiB + 1.5 MiB | **Engine maintainers & release builders** — content-addressed inputs for [building Player media](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/blob/main/BUILD_AND_PACKAGE.md). |
 
 ## Prepared Battle Animation Timelines (Local Generation — Option A)
 
