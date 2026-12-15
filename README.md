@@ -5,6 +5,14 @@
 
 Pair these archives with **[LOD Character Studio (`v0.3.3-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)** (authoring & 9-character battle/field import) and **[LOD HD Player (`v0.1.5-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (playing the HD remaster).
 
+## 🎨 Your first Studio project
+
+1. Extract the [Studio app](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip) into a writable folder.
+2. Extract [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) into that same folder. Check that `library` sits beside `LOD Character Studio.exe`.
+3. Run `Launch Studio.cmd`, select your extracted NTSC-U `files` folder and press **F1** for the Interactive Academy.
+
+[Follow the Studio walkthrough](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Browse all asset files](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta)
+
 ## Which Asset Archive Do I Need?
 
 Download from **[LOD-HD-Assets `v0.1.0-beta`](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta)** *(this is the current Assets release — separate from the older Player `v0.1.0-beta`)*:
