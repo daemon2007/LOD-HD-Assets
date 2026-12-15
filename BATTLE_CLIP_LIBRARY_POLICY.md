@@ -4,18 +4,18 @@
 
 **Option A (Local Generation) is approved by the project owner.** Original-game-derived battle animation timelines (`.anim.json`) and production reference captures (`.production.anim.json`) are **not** distributed as public release downloads. The historical 264-entry `M3-4B1_STUDIO_BATTLE_CLIP_LIBRARY.zip` is **superseded and excluded from public distribution**.
 
-Contributors generate prepared battle timelines locally from their own extracted Legend of Dragoon retail game data (`files/`) using the shipped `ExportBattleAnimation` tool in `Severed-Chains-HD`.
+Contributors generate prepared battle timelines locally from their own extracted Legend of Dragoon retail game data (`files/`) using the shipped `ExportBattleAnimation` tool in `LOD-HD-Player`.
 
 ## Prerequisites
 
 1. Extracted NTSC-U Legend of Dragoon retail data (`files/`, version-5 profile) from your own original discs.
-2. Windows x64 Java 25 and Gradle 9.1.0 (from `Severed-Chains-HD` source).
+2. Windows x64 Java 25 and Gradle 9.1.0 (from `LOD-HD-Player` source).
 3. Authoring character rigs and weapons extracted from `M3-4B1_AUTHORING_ASSETS_01.zip` and `M3-4B1_AUTHORING_ASSETS_02.zip` into your Studio `library/AI_Models/` directory.
 4. Animation slot coordinates from `ADDITION_COVERAGE_MATRIX.csv`, `BATTLE_TIMELINE_IDENTITY_CROSSWALK.csv`, and `STANDARD_BATTLE_ANIMATION_INVENTORY.csv` in this repository.
 
 ## Generating Prepared Native Timelines (`.anim.json`)
 
-From the `Severed-Chains-HD` source root, run the `exportBattleAnimation` Gradle task (`legend.game.submap.fieldparty.ExportBattleAnimation`):
+From the `LOD-HD-Player` source root, run the `exportBattleAnimation` Gradle task (`legend.game.submap.fieldparty.ExportBattleAnimation`):
 
 ```powershell
 .\gradlew.bat exportBattleAnimation -PexportAnimArgs="--rig|<path-to-battle-rig>|--character|<character>|--anim|<path-to-retail-anim-file>|--model|<path-to-retail-model-file>|--weapon|<path-to-weapon-dir>|--out|<studio-library>\library\pose-studio\outputs\battle-clips\<character>\<clip>.anim.json|--clip-type|<idle|addition|standard>|--slot|<slot>|--addition-id|<addition_id>|--drgn-dir|<drgn_dir>"
