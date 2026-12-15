@@ -3,7 +3,7 @@
 > **Just want to play the game?** You do **not** need anything from this repository — download [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) instead.  
 > **Unofficial, noncommercial community asset repository.** Original PS1 game data is never included — contributors supply their own retail game media locally.
 
-Pair these archives with **[LOD Character Studio (`v0.3.2-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.2-beta)** (authoring & 9-character battle import) and **[LOD HD Player (`v0.1.5-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (playing the HD remaster).
+Pair these archives with **[LOD Character Studio (`v0.3.3-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)** (authoring & 9-character battle/field import) and **[LOD HD Player (`v0.1.5-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (playing the HD remaster).
 
 ## Which Asset Archive Do I Need?
 
