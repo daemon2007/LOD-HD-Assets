@@ -8,17 +8,11 @@
 
 <br /><br />
 
-<a href="https://github.com/daemon2007/LOD-HD-Assets/releases">
-  <img src="assets/btn-download-assets.svg" alt="Browse Asset Releases" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-HD-Assets/releases"><img src="assets/btn-download-assets.svg" alt="Browse Asset Releases" height="40" /></a>
 &nbsp;
-<a href="https://github.com/daemon2007/LOD-Studio">
-  <img src="assets/btn-studio.svg" alt="LOD Studio v0.3.3" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-Studio"><img src="assets/btn-studio.svg" alt="LOD Studio" height="40" /></a>
 &nbsp;
-<a href="https://github.com/daemon2007/LOD-HD-Player">
-  <img src="assets/btn-player.svg" alt="LOD HD Player" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-HD-Player"><img src="assets/btn-player.svg" alt="LOD HD Player" height="40" /></a>
 
 <br /><br />
 
@@ -63,8 +57,8 @@ Original-game-derived battle animation timelines (`.anim.json`) are **not** dist
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) |
-| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | Character importer, live animation editor &amp; Interactive Academy v26.1 | [`v0.3.3-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta) |
+| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | Character importer, live animation editor &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Academy onboarding, known limitations &amp; contributing | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
 
