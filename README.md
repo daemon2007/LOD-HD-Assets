@@ -1,32 +1,77 @@
-# Legend of Dragoon HD Contributor Assets
+<div align="center">
 
-> **Just want to play the game?** You do **not** need anything from this repository — download [**LOD HD Player (`v0.1.5-beta`)**](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) instead.  
-> **Unofficial, noncommercial community asset repository.** Original PS1 game data is never included — contributors supply their own retail game media locally.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.jpg" />
+  <img alt="LOD HD Assets — Contributor Packs & Rigs" src="assets/hero-dark.jpg" width="100%" />
+</picture>
 
-Pair these archives with **[LOD Character Studio (`v0.3.3-beta`)](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta)** (authoring & 9-character battle/field import) and **[LOD HD Player (`v0.1.5-beta`)](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta)** (playing the HD remaster).
+<br /><br />
 
-## 🎨 Your first Studio project
+<a href="https://github.com/daemon2007/LOD-HD-Assets/releases">
+  <img src="assets/btn-download-assets.svg" alt="Browse Asset Releases" height="40" />
+</a>
+&nbsp;
+<a href="https://github.com/daemon2007/LOD-Studio">
+  <img src="assets/btn-studio.svg" alt="LOD Studio v0.3.3" height="40" />
+</a>
+&nbsp;
+<a href="https://github.com/daemon2007/LOD-HD-Player">
+  <img src="assets/btn-player.svg" alt="LOD HD Player" height="40" />
+</a>
 
-1. Extract the [Studio app](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip) into a writable folder.
-2. Extract [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) into that same folder. Check that `library` sits beside `LOD Character Studio.exe`.
-3. Run `Launch Studio.cmd`, select your extracted NTSC-U `files` folder and press **F1** for the Interactive Academy.
+<br /><br />
 
-[Follow the Studio walkthrough](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Browse all asset files](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta)
+<sub><b>Retail-Free Contributor Assets</b> &nbsp;·&nbsp; Starter Packs &amp; 9-Character Authoring Rigs &nbsp;·&nbsp; Option A Local Clip Generation</sub><br />
+<sub>Unofficial, noncommercial community asset repository. Original PS1 game data is never included.</sub>
 
-## Which Asset Archive Do I Need?
+</div>
 
-Download from **[LOD-HD-Assets `v0.1.0-beta`](https://github.com/daemon2007/LOD-HD-Assets/releases/tag/v0.1.0-beta)** *(this is the current Assets release — separate from the older Player `v0.1.0-beta`)*:
+<br />
 
-| Archive | Size | Who needs it |
+## Choose Your Asset Pack
+
+Download from **[LOD-HD-Assets Releases](https://github.com/daemon2007/LOD-HD-Assets/releases)**:
+
+| Archive | Size | Who Needs It |
 | --- | ---: | --- |
-| **Studio Starter Assets** ([`M3-4B1_STUDIO_STARTER_ASSETS.zip`](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip)) | 43.7 MiB | **Everyone starting LOD Character Studio** — extract into the folder containing `LOD Character Studio.exe`. |
-| **Authoring Assets Part 1 & 2** ([`M3-4B1_AUTHORING_ASSETS_01.zip`](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_AUTHORING_ASSETS_01.zip), [`M3-4B1_AUTHORING_ASSETS_02.zip`](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_AUTHORING_ASSETS_02.zip)) | 1.64 GiB + 288 MiB | **9-character animators & artists** — extract into the same Studio root (their `library/` folders merge). Keep your edits under `state/`. |
-| **Player Payloads & Packaging Inputs** (`M3-4B1_PLAYER_PAYLOADS.zip`, `M3-4B1_PLAYER_PACKAGING_INPUTS.zip`) | 1.58 GiB + 1.5 MiB | **Engine maintainers & release builders** — content-addressed inputs for [building Player media](https://github.com/daemon2007/LOD-HD-Player/blob/main/BUILD_AND_PACKAGE.md). |
+| **Kongol Starter Assets**<br />`M3-4B1_STUDIO_STARTER_ASSETS.zip` | 44 MB | **Everyone starting LOD Studio** — extract into the Studio executable folder for your first field &amp; battle exercises. |
+| **Authoring Assets Part 1 &amp; 2**<br />`M3-4B1_AUTHORING_ASSETS_01.zip`, `..._02.zip` | 1.64 GB + 288 MB | **9-character animators &amp; artists** — extract into the same Studio root (their `library/` folders merge; keep edits under `state/`). |
+| **Player Payloads &amp; Packaging Inputs**<br />`M3-4B1_PLAYER_PAYLOADS.zip`, `..._INPUTS.zip` | 1.58 GB + 1.5 MB | **Engine maintainers &amp; release builders** — content-addressed inputs for [building Player media](https://github.com/daemon2007/LOD-HD-Player/blob/main/BUILD_AND_PACKAGE.md). |
 
-## Prepared Battle Animation Timelines (Local Generation — Option A)
+---
 
-Original-game-derived battle animation timelines (`.anim.json`) are **not** distributed as a downloadable ZIP. Contributors generate all **350 prepared timelines** locally from their own extracted NTSC-U retail data using `ExportBattleAnimation` in `LOD-HD-Player`.
+## Prepared Battle Animation Timelines (Option A)
 
-- **[Battle Clip Library Policy & Local Generation Commands](BATTLE_CLIP_LIBRARY_POLICY.md)**
-- **Reference Inventories:** [Addition Coverage Matrix](ADDITION_COVERAGE_MATRIX.csv) · [Battle Timeline Identity Crosswalk](BATTLE_TIMELINE_IDENTITY_CROSSWALK.csv) · [Standard Battle Animation Inventory](STANDARD_BATTLE_ANIMATION_INVENTORY.csv) · [Asset Distribution Manifest](CONTRIBUTOR_ASSET_DISTRIBUTION_MANIFEST.json)
-- **Guides:** [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) · [Academy Practice](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/ACADEMY_PRACTICE.md) · [Share a Correction](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/CONTRIBUTING.md)
+Original-game-derived battle animation timelines (`.anim.json`) are **not** distributed as a downloadable ZIP. Contributors generate all **350 prepared timelines** locally from their own extracted NTSC-U retail data using `ExportBattleAnimation` in [`LOD-HD-Player`](https://github.com/daemon2007/LOD-HD-Player).
+
+<details>
+<summary><b>Reference Inventories &amp; Manifests</b></summary>
+<br />
+
+- **[Battle Clip Library Policy &amp; Local Generation Commands](BATTLE_CLIP_LIBRARY_POLICY.md)**
+- **[Addition Coverage Matrix](ADDITION_COVERAGE_MATRIX.csv)**
+- **[Battle Timeline Identity Crosswalk](BATTLE_TIMELINE_IDENTITY_CROSSWALK.csv)**
+- **[Standard Battle Animation Inventory](STANDARD_BATTLE_ANIMATION_INVENTORY.csv)**
+- **[Asset Distribution Manifest](CONTRIBUTOR_ASSET_DISTRIBUTION_MANIFEST.json)**
+
+</details>
+
+---
+
+## Project Ecosystem
+
+| Repository | Purpose | Latest |
+| --- | --- | --- |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.5-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.5-beta) |
+| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | Character importer, live animation editor &amp; Interactive Academy v26.1 | [`v0.3.3-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.3.3-beta) |
+| **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
+| **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Academy onboarding, known limitations &amp; contributing | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md">Studio First Steps</a> &nbsp;·&nbsp;
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/ACADEMY_PRACTICE.md">Academy Practice</a> &nbsp;·&nbsp;
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/CONTRIBUTING.md">Share a Correction</a>
+  </sub>
+</p>
